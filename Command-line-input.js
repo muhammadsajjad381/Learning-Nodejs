@@ -1,6 +1,4 @@
-// console.log('====================================');
-// console.log(`Sajjad ${srg[3]}`);
-// console.log('====================================');
+
 
 const { log } = require("console");
 const http = require("http")
@@ -17,4 +15,3 @@ http.createServer((req, res) => {
 
 
 
-// for dynamic PORT 
